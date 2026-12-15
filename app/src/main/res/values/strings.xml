@@ -1,0 +1,179 @@
+<resources>
+    <string name="app_name">MotoGo</string>
+    <string name="tagline">Rent a ride. Go anywhere.</string>
+
+    <!-- Login & Register -->
+    <string name="login_title">Log in to continue</string>
+    <string name="login_subtitle">Your next ride is one tap away.</string>
+    <string name="email">Username or email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="full_name">Full name</string>
+    <string name="phone_number">Phone number</string>
+    <string name="address_city">Address / City</string>
+    <string name="shop_name_label">Shop name</string>
+    <string name="license_number">Driver\'s license no.</string>
+    <string name="login">Login</string>
+    <string name="or_divider">— or —</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="no_account_register">Don\'t have an account? Register</string>
+    <string name="register_title">Create your account</string>
+    <string name="register_subtitle">Join MotoGo as a rider or a shop partner.</string>
+    <string name="account_type">Account type</string>
+    <string name="role_customer">Customer</string>
+    <string name="role_shop_owner">Shop Owner</string>
+    <string name="create_account">Create Account</string>
+    <string name="have_account_login">Already have an account? Log in</string>
+    <string name="log_out">Log out</string>
+    <string name="overview">Overview</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="platform_totals">Platform totals</string>
+    <string name="management">Management</string>
+
+    <!-- Customer home -->
+    <string name="home_greeting">Hi, Rider!</string>
+    <string name="home_subtitle">Where do you want to ride today?</string>
+    <string name="search_hint">Search motorcycle, type or location</string>
+    <string name="nearby_motorcycles">Available motorcycles</string>
+    <string name="no_results">No motorcycles found. Try another search.</string>
+    <string name="view_details">View Details</string>
+
+    <!-- Details -->
+    <string name="details_title">Motorcycle Details</string>
+    <string name="specifications">Specifications</string>
+    <string name="engine">Engine</string>
+    <string name="transmission">Transmission</string>
+    <string name="fuel_type">Fuel type</string>
+    <string name="location">Location</string>
+    <string name="rating">Rating</string>
+    <string name="shop">Shop</string>
+    <string name="description">Description</string>
+    <string name="per_day">/day</string>
+    <string name="book_now">Book Now</string>
+    <string name="security_deposit">Security deposit</string>
+
+    <!-- Booking -->
+    <string name="booking_title">Book this motorcycle</string>
+    <string name="pickup_date">Pickup date</string>
+    <string name="return_date">Return date</string>
+    <string name="price_per_day">Price per day</string>
+    <string name="number_of_days">Number of days</string>
+    <string name="rental_fee">Rental fee</string>
+    <string name="total_price">Total price</string>
+    <string name="confirm_booking">Confirm Booking</string>
+
+    <!-- Confirmation -->
+    <string name="booking_sent">Booking Request Sent!</string>
+    <string name="booking_sent_subtitle">The shop will review your request shortly.</string>
+    <string name="view_my_bookings">View My Bookings</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="motorcycle">Motorcycle</string>
+    <string name="total">Total</string>
+    <string name="booking_status">Booking status</string>
+
+    <!-- My bookings -->
+    <string name="my_bookings_title">My Bookings</string>
+    <string name="my_bookings_subtitle">Previous and current rentals</string>
+    <string name="no_bookings">You have no bookings yet.</string>
+
+    <!-- Shop owner -->
+    <string name="shop_dashboard">Shop Owner Dashboard</string>
+    <string name="shop_dashboard_subtitle">Naga City Motors</string>
+    <string name="motorcycles">Motorcycles</string>
+    <string name="pending_bookings">Pending bookings</string>
+    <string name="confirmed_bookings">Confirmed bookings</string>
+    <string name="earnings">Earnings</string>
+    <string name="manage_shop_title">Manage My Shop</string>
+    <string name="manage_motorcycles">Manage Motorcycles</string>
+    <string name="add_motorcycle">Add Motorcycle</string>
+    <string name="add_motorcycle_subtitle">Publish a new motorcycle for rent</string>
+    <string name="motorcycle_name_hint">e.g. Honda Click 125i</string>
+    <string name="motorcycle_type">Motorcycle type</string>
+    <string name="engine_cc_hint">e.g. 125cc</string>
+    <string name="city_location_hint">e.g. Naga City</string>
+    <string name="description_hint">Include helmets, phone holder, condition, etc.</string>
+    <string name="publish_motorcycle">Publish Motorcycle</string>
+    <string name="view_bookings">View Bookings</string>
+    <string name="accept_booking">Accept Booking</string>
+
+    <!-- Admin -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="admin_dashboard_subtitle">MotoGo platform overview</string>
+    <string name="total_users">Total users</string>
+    <string name="total_shops">Total shops</string>
+    <string name="total_motorcycles">Total motorcycles</string>
+    <string name="total_bookings">Total bookings</string>
+    <string name="manage_users">Manage Users</string>
+    <string name="manage_shops">Manage Shops</string>
+    <string name="manage_bookings">Manage Bookings</string>
+    <string name="close">Close</string>
+    <string name="back">‹ Back</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_bookings">Bookings</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_users">Users</string>
+    <string name="nav_logout">Log out</string>
+    <string name="nav_tracker">Tracker</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="account_details">Account details</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="access_level">Access level</string>
+    <string name="member_since">Member since</string>
+    <string name="sign_in_method">Sign-in method</string>
+
+    <!-- Motorcycle tracker -->
+    <string name="tracker_title">Motorcycle Tracker</string>
+    <string name="track_motorcycles">Track Motorcycles</string>
+    <string name="track_this_motorcycle">Track Motorcycle</string>
+    <string name="rider">Rider</string>
+    <string name="rider_name">Rider name</string>
+    <string name="rider_name_hint">Enter rider full name</string>
+    <string name="rider_id_label">User ID</string>
+    <string name="tracker_id_label">Tracker ID</string>
+    <string name="release_to_rider">Release to Rider</string>
+    <string name="mark_returned">Mark as Returned</string>
+    <string name="set_at_shop_keep_confirmed">Set Back to At Shop</string>
+    <string name="with_rider">With rider</string>
+    <string name="at_shop">At shop</string>
+    <string name="custody_status">Motor custody</string>
+    <string name="manage_custody_title">Manage Motor Custody</string>
+    <string name="live_location">Live location</string>
+    <string name="current_area">Current location</string>
+    <string name="gps_coordinates">GPS coordinates</string>
+    <string name="distance_from_shop">Distance from shop</string>
+    <string name="last_updated">Last updated</string>
+    <string name="refresh_location">Refresh Location</string>
+    <string name="rental_timeline">Rental &amp; Tracking Timeline</string>
+    <string name="step_booked">Booking placed</string>
+    <string name="step_confirmed">Confirmed by shop</string>
+    <string name="step_released">Released to rider (Live tracking)</string>
+    <string name="step_returned">Returned to shop</string>
+    <string name="search_tracker_hint">Search by rider name, ID, or motorcycle</string>
+    <string name="filter_all">All</string>
+    <string name="filter_with_rider">With Rider</string>
+    <string name="filter_at_shop">At Shop</string>
+    <string name="track_location">Track Location</string>
+    <string name="view_booking_details">View Booking Details</string>
+    <string name="no_tracked_bookings">No matching booked motorcycles found.</string>
+    <string name="tap_to_track">Tap to track ›</string>
+    <string name="live_tracking_badge">LIVE GPS</string>
+    <string name="parked_at_shop_badge">AT SHOP</string>
+
+    <!-- Booking details -->
+    <string name="booking_details_title">Booking Details</string>
+    <string name="pending_requests">Pending Requests</string>
+    <string name="cancel_booking">Cancel Booking</string>
+    <string name="accept">Accept</string>
+    <string name="cancel">Cancel</string>
+    <string name="review">Review</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_motorcycle_image">Motorcycle photo</string>
+    <string name="cd_logo">MotoGo logo</string>
+</resources>

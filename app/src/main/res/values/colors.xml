@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- MotoGo brand -->
+    <color name="moto_green">#FF248F7F</color>
+    <color name="moto_green_dark">#FF1B6F63</color>
+    <color name="moto_green_light">#FFE6F4F1</color>
+
+    <!-- Text -->
+    <color name="text_dark">#FF1B1B1B</color>
+    <color name="text_muted">#FF6B6B6B</color>
+
+    <!-- Lines and surfaces -->
+    <color name="divider">#FFE3E6E5</color>
+
+    <!-- Booking status colours -->
+    <color name="pending_bg">#FFFFF3D6</color>
+    <color name="pending_text">#FF8A5B00</color>
+    <color name="confirmed_bg">#FFE6F4F1</color>
+    <color name="confirmed_text">#FF1B6F63</color>
+    <color name="completed_bg">#FFE7EFFB</color>
+    <color name="completed_text">#FF2A5FA8</color>
+    <color name="cancelled_bg">#FFFDECEC</color>
+    <color name="cancelled_text">#FFB3261E</color>
+</resources>

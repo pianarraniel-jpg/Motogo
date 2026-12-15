@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="28dp">
+
+        <!-- Green header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header_green"
+            android:elevation="2dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:id="@+id/btnBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_chip_light"
+                android:paddingStart="14dp"
+                android:paddingTop="7dp"
+                android:paddingEnd="14dp"
+                android:paddingBottom="7dp"
+                android:text="@string/back"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="@string/manage_shop_title"
+                android:textColor="@color/white"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/shop_dashboard_subtitle"
+                android:textColor="#CCE8E3"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Pending requests summary -->
+        <LinearLayout
+            android:id="@+id/llPendingCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_card"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="14dp">
+
+            <ImageView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:background="@drawable/bg_oval_amber"
+                android:contentDescription="@null"
+                android:padding="8dp"
+                android:src="@drawable/ic_calendar"
+                android:tint="@color/pending_text" />
+
+            <TextView
+                android:id="@+id/tvPendingList"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:textColor="@color/text_dark"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnAddMotorcycle"
+            style="@style/Widget.MotoGo.Button"
+            android:layout_width="match_parent"
+            android:layout_marginTop="20dp"
+            android:text="@string/add_motorcycle" />
+
+        <Button
+            android:id="@+id/btnManageMotorcycles"
+            style="@style/Widget.MotoGo.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_marginTop="10dp"
+            android:text="@string/manage_motorcycles" />
+
+        <Button
+            android:id="@+id/btnViewBookings"
+            style="@style/Widget.MotoGo.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_marginTop="10dp"
+            android:text="@string/view_bookings" />
+
+        <Button
+            android:id="@+id/btnPendingRequests"
+            style="@style/Widget.MotoGo.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_marginTop="10dp"
+            android:text="@string/pending_requests" />
+
+        <Button
+            android:id="@+id/btnTracker"
+            style="@style/Widget.MotoGo.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_marginTop="10dp"
+            android:text="@string/track_motorcycles" />
+    </LinearLayout>
+    </ScrollView>
+</LinearLayout>

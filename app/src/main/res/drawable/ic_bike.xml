@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Rear wheel -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M5.5,17 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0"
+        android:strokeColor="@color/moto_green"
+        android:strokeWidth="1.6" />
+
+    <!-- Front wheel -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M18.5,17 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0"
+        android:strokeColor="@color/moto_green"
+        android:strokeWidth="1.6" />
+
+    <!-- Body, seat, fork and handlebar -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M5.5,17 L8.5,11.5 L13.8,11.5 L16.2,14.2 L18.5,17 M8.5,11.5 L9.6,9.2 L12.2,9.2 M16.2,14.2 L15.6,9.6 L18.4,8.4"
+        android:strokeColor="@color/moto_green"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.6" />
+</vector>
