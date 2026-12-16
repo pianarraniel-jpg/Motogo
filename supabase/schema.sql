@@ -152,32 +152,44 @@ alter table public.shops enable row level security;
 alter table public.motorcycles enable row level security;
 alter table public.bookings enable row level security;
 
--- Authenticated policies
+-- Authenticated policies (drop first so this script can be re-run safely)
+drop policy if exists "Authenticated users can read profiles" on public.profiles;
 create policy "Authenticated users can read profiles"
     on public.profiles for select to authenticated using (true);
+drop policy if exists "Users can insert own profile" on public.profiles;
 create policy "Users can insert own profile"
     on public.profiles for insert to authenticated with check (auth.uid() = id);
+drop policy if exists "Users can update own profile" on public.profiles;
 create policy "Users can update own profile"
     on public.profiles for update to authenticated using (auth.uid() = id);
 
+drop policy if exists "Authenticated users can read shops" on public.shops;
 create policy "Authenticated users can read shops"
     on public.shops for select to authenticated using (true);
+drop policy if exists "Authenticated users can insert shops" on public.shops;
 create policy "Authenticated users can insert shops"
     on public.shops for insert to authenticated with check (true);
+drop policy if exists "Owners can update shops" on public.shops;
 create policy "Owners can update shops"
     on public.shops for update to authenticated using (true);
 
+drop policy if exists "Authenticated users can read motorcycles" on public.motorcycles;
 create policy "Authenticated users can read motorcycles"
     on public.motorcycles for select to authenticated using (true);
+drop policy if exists "Authenticated users can manage motorcycles" on public.motorcycles;
 create policy "Authenticated users can manage motorcycles"
     on public.motorcycles for insert to authenticated with check (true);
+drop policy if exists "Authenticated users can update motorcycles" on public.motorcycles;
 create policy "Authenticated users can update motorcycles"
     on public.motorcycles for update to authenticated using (true);
 
+drop policy if exists "Authenticated users can read bookings" on public.bookings;
 create policy "Authenticated users can read bookings"
     on public.bookings for select to authenticated using (true);
+drop policy if exists "Authenticated users can create bookings" on public.bookings;
 create policy "Authenticated users can create bookings"
     on public.bookings for insert to authenticated with check (true);
+drop policy if exists "Authenticated users can update bookings" on public.bookings;
 create policy "Authenticated users can update bookings"
     on public.bookings for update to authenticated using (true);
 
